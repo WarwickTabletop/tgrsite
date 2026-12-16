@@ -469,28 +469,6 @@
     }
   },
   {
-    "model": "navbar.baritem",
-    "pk": 3,
-    "fields": {
-      "sort_index": 5,
-      "text": "Boardgames",
-      "icon": "fa-chess",
-      "icon_set": "fas",
-      "target": "/inventory/boardgames/"
-    }
-  },
-  {
-    "model": "navbar.baritem",
-    "pk": 4,
-    "fields": {
-      "sort_index": 6,
-      "text": "Our Sponsors",
-      "icon": "fa-handshake",
-      "icon_set": "fas",
-      "target": "/sponsorships/"
-    }
-  },
-  {
     "model": "navbar.bardropdown",
     "pk": 1,
     "fields": {
@@ -517,6 +495,26 @@
       "sort_index": 4,
       "text": "LARP",
       "icon": "fa-hat-wizard",
+      "icon_set": "fas"
+    }
+  },
+  {
+    "model": "navbar.bardropdown",
+    "pk": 4,
+    "fields": {
+      "sort_index": 5,
+      "text": "About Us",
+      "icon": "fa-info-circle",
+      "icon_set": "fas"
+    }
+  },
+  {
+    "model": "navbar.bardropdown",
+    "pk": 5,
+    "fields": {
+      "sort_index": 6,
+      "text": "Equipment",
+      "icon": "fa-boxes",
       "icon_set": "fas"
     }
   },
@@ -597,10 +595,10 @@
     "pk": 7,
     "fields": {
       "sort_index": 1,
-      "text": "Equipment",
+      "text": "LARP",
       "icon": "fa-shield-alt",
       "icon_set": "fas",
-      "parent": 3,
+      "parent": 5,
       "target": "/inventory/larp/"
     }
   },
@@ -626,6 +624,30 @@
       "icon_set": "fas",
       "parent": 3,
       "target": "/static/Locations-In-Unity.pdf"
+    }
+  },
+  {
+    "model": "navbar.dropdownitem",
+    "pk": 10,
+    "fields": {
+      "sort_index": 0,
+      "text": "The Society",
+      "icon": "fa-dice",
+      "icon_set": "fas",
+      "parent": 4,
+      "target": "/page/about/"
+    }
+  },
+  {
+    "model": "navbar.dropdownitem",
+    "pk": 11,
+    "fields": {
+      "sort_index": 0,
+      "text": "Board Games",
+      "icon": "fa-chess",
+      "icon_set": "fas",
+      "parent": 5,
+      "target": "/inventory/boardgames/"
     }
   },
   {
@@ -2054,5 +2076,229 @@
       "key": "webcal_sub",
       "value": "<table class=\"table table-condensed\" style=\"margin-bottom: 0;\">\r\n    <thead>\r\n    <tr>\r\n        <td class=\"wordwrap\">\r\n            Subscribe with your default calender\r\n        </td>\r\n        <td class=\"wordwrap\">\r\n            You can also copy this link into your preferred viewer (such as google calender):\r\n        </td>\r\n    </tr>\r\n    </thead>\r\n    <tbody>\r\n    <tr>\r\n        <td>\r\n            <a class=\"btn btn-primary\"\r\n               href=\"webcal://calendar.google.com/calendar/ical/c5dniimpel4004uakujbsi5o9c%40group.calendar.google.com/public/basic.ics\">\r\n                Special Events\r\n            </a>\r\n        </td>\r\n        <td class=\"wordwrap aggresivewb\">\r\n            <a class=\"wordwrap aggresivewb\" href=\"webcal://calendar.google.com/calendar/ical/c5dniimpel4004uakujbsi5o9c%40group.calendar.google.com/public/basic.ics\">\r\n                https://calendar.google.com/calendar/ical/c5dniimpel4004uakujbsi5o9c%40group.calendar.google.com/public/basic.ics\r\n            </a>\r\n        </td>\r\n    </tr>\r\n    <tr>\r\n        <td>\r\n            <a class=\"btn btn-primary\"\r\n               href=\"webcal://calendar.google.com/calendar/ical/eq5s8sn24qob633p50pb4dm9g0%40group.calendar.google.com/public/basic.ics\">\r\n                Wargames\r\n            </a>\r\n        </td>\r\n        <td class=\"wordwrap aggresivewb\">\r\n            <a class=\"wordwrap aggresivewb\" href=\"webcal://calendar.google.com/calendar/ical/eq5s8sn24qob633p50pb4dm9g0%40group.calendar.google.com/public/basic.ics\">\r\n                https://calendar.google.com/calendar/ical/eq5s8sn24qob633p50pb4dm9g0%40group.calendar.google.com/public/basic.ics\r\n            </a>\r\n        </td>\r\n    </tr>\r\n    <tr>\r\n        <td>\r\n            <a class=\"btn btn-primary\"\r\n               href=\"webcal://calendar.google.com/calendar/ical/qdbku8db1v9g5l6pl505usnpco%40group.calendar.google.com/public/basic.ics\">\r\n                Magic: Draft\r\n            </a>\r\n        </td>\r\n        <td class=\"wordwrap aggresivewb\">\r\n            <a class=\"wordwrap aggresivewb\" href=\"webcal://calendar.google.com/calendar/ical/qdbku8db1v9g5l6pl505usnpco%40group.calendar.google.com/public/basic.ics\">\r\n                https://calendar.google.com/calendar/ical/qdbku8db1v9g5l6pl505usnpco%40group.calendar.google.com/public/basic.ics\r\n            </a>\r\n        </td>\r\n    </tr>\r\n    <tr>\r\n        <td>\r\n            <a class=\"btn btn-primary\"\r\n               href=\"webcal://calendar.google.com/calendar/ical/948ckol62k9hp0489kqqk2uqtk%40group.calendar.google.com/public/basic.ics\">\r\n                Boardgames\r\n            </a>\r\n        </td>\r\n        <td class=\"wordwrap aggresivewb\">\r\n            <a class=\"wordwrap aggresivewb\" href=\"webcal://calendar.google.com/calendar/ical/948ckol62k9hp0489kqqk2uqtk%40group.calendar.google.com/public/basic.ics\">\r\n                https://calendar.google.com/calendar/ical/948ckol62k9hp0489kqqk2uqtk%40group.calendar.google.com/public/basic.ics\r\n            </a>\r\n        </td>\r\n    </tr>\r\n    <tr>\r\n        <td>\r\n            <a class=\"btn btn-primary\"\r\n               href=\"webcal://calendar.google.com/calendar/ical/o48u1g5k1pqup81p4keuacjubk%40group.calendar.google.com/public/basic.ics\">\r\n                CCGs\r\n            </a>\r\n        </td>\r\n        <td class=\"wordwrap aggresivewb\">\r\n            <a class=\"wordwrap aggresivewb\" href=\"webcal://calendar.google.com/calendar/ical/o48u1g5k1pqup81p4keuacjubk%40group.calendar.google.com/public/basic.ics\">\r\n                https://calendar.google.com/calendar/ical/o48u1g5k1pqup81p4keuacjubk%40group.calendar.google.com/public/basic.ics\r\n            </a>\r\n        </td>\r\n    </tr>\r\n    <tr>\r\n        <td>\r\n            <a class=\"btn btn-primary\"\r\n               href=\"webcal://calendar.google.com/calendar/ical/nqvn3jo98b6q2otou92adul05o%40group.calendar.google.com/public/basic.ics\">\r\n                LAPR\r\n            </a>\r\n        </td>\r\n        <td class=\"wordwrap aggresivewb\">\r\n            <a class=\"wordwrap aggresivewb\" href=\"webcal://calendar.google.com/calendar/ical/nqvn3jo98b6q2otou92adul05o%40group.calendar.google.com/public/basic.ics\">\r\n                https://calendar.google.com/calendar/ical/nqvn3jo98b6q2otou92adul05o%40group.calendar.google.com/public/basic.ics\r\n            </a>\r\n        </td>\r\n    </tr>\r\n    </tbody>\r\n</table>"
     }
+  },
+  {
+	  "model":"forum.Forum",
+	  "pk": 1,
+	  "fields": {
+		  "title": "General Discussion",
+		  "description": "Somewhere to Discuss... General Things (o7)"
+	  }
+  },
+  {
+	  "model":"forum.Forum",
+	  "pk": 2,
+	  "fields": {
+		  "title": "Tech Officer Appreciation Thread",
+		  "description": "For venerating our glorious overlords"
+	  }
+  },
+  {
+	  "model":"forum.Forum",
+	  "pk": 3,
+	  "fields": {
+		  "title": "Fun Facts",
+		  "description": "Because subforums exist! And sometimes need testing",
+		  "parent": 2
+	  }
+  },
+  {
+	  "model":"forum.Forum",
+	  "pk": 4,
+	  "fields": {
+		  "title": "We've Had A Subforum, Yes",
+		  "description": "But what about Second Subforum??",
+		  "parent": 2
+	  }
+  },
+  {
+	  "model":"forum.Forum",
+	  "pk": 5,
+	  "fields": {
+		  "title": "I Get Knocked Down, But I Get Up Again",
+		  "parent": 6
+	  }
+  },
+  {
+	  "model":"forum.Forum",
+	  "pk": 6,
+	  "fields": {
+		  "title": "You're Never Gonna Keep Me Down",
+		  "parent": 5
+	  }
+  },
+  {
+	  "model":"forum.Forum",
+	  "pk": 7,
+	  "fields": {
+		  "title": "I need to do some recursion, but before that...",
+		  "parent": 7
+	  }
+  },
+  {
+	  "model":"forum.Forum",
+	  "pk": 8,
+	  "fields": {
+		  "title": "Fixture Documentation",
+		  "description": "Because JSON doesn't have comments"
+	  }
+  },
+  {
+	  "model":"forum.Thread",
+	  "pk": 1,
+	  "fields": {
+		  "title": "Hey, did you know anyone can make one of these?",
+		  "body": "Really, anyone. It's kinda obsolete since the discord, but ah well.",
+		  "author": 1,
+		  "forum": 1,
+		  "pub_date": "2026-01-01T00:00:00+00:00"
+	  }
+  },
+  {
+	  "model":"forum.Thread",
+	  "pk": 2,
+	  "fields": {
+		  "title": "On The Topic Of Character Limits",
+		  "body": "All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri a dull boy. All work and no play makes Teri-",
+		  "author": 1,
+		  "forum": 1,
+		  "pub_date": "2026-12-14T00:00:00+00:00"
+	  }
+  },
+  {
+	  "model":"forum.Thread",
+	  "pk": 3,
+	  "fields": {
+		  "title": "The Tech Officer's Prayer",
+		  "body": "Agimus tibi gratias omnipotens magistratus, pro universis labor tuum, qui vivis et regnas usque ad proximum AGM. Protege nos muro tuo ignis. Amen.",
+		  "author": 1,
+		  "forum": 2,
+		  "pub_date": "2049-01-01T00:00:00+00:00"
+	  }
+  },
+  {
+	  "model":"forum.Thread",
+	  "pk": 4,
+	  "fields": {
+		  "title": "Fun Facts about the Tech Officer and Website",
+		  "body": "- The Tech Officer used to be called the Web Monkey! \n- There are pages on the live website that aren't linked to anywhere... except for here! \n- The current Tech Officer is really, really cool. \n- I am not being held at gunpoint to write this. \n- The Tech Officer's list of codes includes verification, backup, encryption, of Conduct, handkerchief, moral, bar and nuclear. \n- The Tech Officer can fly. \n- If you want to see some interesting subforums, check [here](/forum/5/) and [here](/forum/7/).",
+		  "author": 1,
+		  "forum": 3,
+		  "pub_date": "2026-12-15T00:00:00+00:00"
+	  }
+  },
+  {
+	  "model":"forum.Thread",
+	  "pk": 5,
+	  "fields": {
+		  "title": "Hey doesn't this violate some kind of axiom",
+		  "body": "I swear some guy called Russell had something to say about this",
+		  "author": 1,
+		  "forum": 7,
+		  "pub_date": "2026-12-15T00:00:00+00:00"
+	  }
+  },
+  {
+	  "model":"forum.Thread",
+	  "pk": 6,
+	  "fields": {
+		  "title": "How To Fixture Awesomely",
+		  "body": "I hope Phoebe knows how much that document name has affected my lexicon. Anyway. So you want to edit the fixture? Some basic tips: \n- Indent your stuff properly and make sure the objects of the same type (eg. threads) are all in the same area, preferably in order of \"pk\" (which seems to be one-indexed rather than zero-indexed). \n- Make a database file with just your user in it and copy the database from that to reset, rather than re-setting it up every time. It'll save you hours in the long run. \n- If your fixture doesn't work, make sure there isn't a comma at the end of any lists of data (eg. fields or the full list of objects). It breaks if you do that. \n- If an object doesn't have any examples, check its Class definition in the relevent models.py file for which variables to include. \n- Before you make an official version of the fixture, format all your dates properly (add 'T00:00:00+00:00' to the end) to avoid like 10 scary warnings when the next person uses it.",
+		  "author": 1,
+		  "forum": 8,
+		  "pub_date": "2026-12-15T00:00:00+00:00"
+	  }
+  },
+  {
+	  "model":"forum.Response",
+	  "pk": 1,
+	  "fields": {
+		  "body": "You even get achievements for making them!",
+		  "author": 1,
+		  "thread": 1,
+		  "pub_date": "2026-01-03T00:00:00+00:00"
+	  }
+  },
+  {
+	  "model":"forum.Response",
+	  "pk": 2,
+	  "fields": {
+		  "body": "(You can also get the Events achievement for making drafts, which is a great way to not clog up the feed.)",
+		  "author": 1,
+		  "thread": 1,
+		  "pub_date": "2026-02-23T00:00:00+00:00"
+	  }
+  },
+  {
+	  "model":"forum.Response",
+	  "pk": 3,
+	  "fields": {
+		  "body": "If you see this, message a screenshot to the Tech Officer for an achievement.",
+		  "author": 1,
+		  "thread": 1,
+		  "pub_date": "2026-04-01T00:00:00+00:00"
+	  }
+  },
+  {
+	  "model":"forum.Response",
+	  "pk": 4,
+	  "fields": {
+		  "body": "I **really** hope this doesn't slow the fixture down because my god does it make me laugh. Also, look ma, no timestamp verification!!",
+		  "author": 1,
+		  "thread": 2,
+		  "pub_date": "1954-07-29T00:00:00+00:00"
+	  }
+  },
+  {
+	  "model": "rpgs.Rpg",
+	  "pk": 1,
+	  "fields": {
+		  "title": "Old As Balls Event",
+		  "players_wanted": 10,
+		  "created_at": "2018-10-05T00:00:00+00:00",
+		  "creator_id": 1
+	  }
+  },
+  {
+	  "model": "rpgs.Rpg",
+	  "pk": 2,
+	  "fields": {
+		  "title": "New But Full",
+		  "players_wanted": 1,
+		  "created_at": "2026-11-15T00:00:00+00:00",
+		  "creator_id": 1,
+		  "members": [1]
+	  }
+  },
+  {
+	  "model": "rpgs.Rpg",
+	  "pk": 3,
+	  "fields": {
+		  "title": "Older And Full",
+		  "players_wanted": 1,
+		  "created_at": "2024-11-15T00:00:00+00:00",
+		  "creator_id": 1,
+		  "members": [1]
+	  }
+  },
+  {
+	  "model": "rpgs.Rpg",
+	  "pk": 4,
+	  "fields": {
+		  "title": "New And Not Full",
+		  "players_wanted": 10,
+		  "created_at": "2026-11-14T00:00:00+00:00",
+		  "creator_id": 1
+	  }
+  },
+  {
+	  "model": "rpgs.Rpg",
+	  "pk": 5,
+	  "fields": {
+		  "title": "New And Not Full 2",
+		  "players_wanted": 10,
+		  "created_at": "2026-11-17T00:00:00+00:00",
+		  "creator_id": 1
+	  }
   }
 ]
