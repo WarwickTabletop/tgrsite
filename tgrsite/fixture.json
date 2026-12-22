@@ -2300,5 +2300,38 @@
 		  "created_at": "2026-11-17T00:00:00+00:00",
 		  "creator_id": 1
 	  }
+  },
+  {
+	  "model": "exec.ExecRole",
+	  "pk": 1,
+	  "fields": {
+		  "sort_index": 0,
+		  "role_title": "President",
+		  "bio": "The job of the **President** is to make sure everyone feels welcome and listened to, and make sure everything runs smoothly. Given you seem to be the only person here, you should find this easy!",
+		  "responsibilities": "- Represents the society and oversees all of its activities \n  - Thus should be involved in every part of the society in some way\n - Assists in running events where needed\n- Ensures every exec is fulfilling their duty\n- Makes executive decisions on matters that are time-sensitive, that don’t require exec discussion, or that are a point of conflict amongst the exec\n- Is the principle contact point between the Society and the SU/University\n - Principle respondent to SU communication\n  - Responsible for any collaborations with the SU/University, such as Postgraduate Board Games\n  - Represents the society at the termly Societies Council.\n- Is the principle contact point between the Society and other Societies\n  - Is responsible for any collaborations that may be made (though may delegate this to other exec where appropriate)\n  - Is responsible for inter-society events",
+		  "incumbent": 1
+	  }
+  },
+  {
+	  "model": "exec.ExecRole",
+	  "pk": 2,
+	  "fields": {
+		  "sort_index": 1,
+		  "role_title": "Tech Officer",
+		  "bio": "The job of the **Tech Officer** is to maintain our lovely website and Discord server, lead server moderation, and update the fixture whenever I send them another file!",
+		  "responsibilities": "I'm not writing all those bullet points out again are you kidding?!",
+		  "incumbent": 1
+	  }
+  },
+  {
+	  "model": "exec.ExecRole",
+	  "pk": 3,
+	  "fields": {
+		  "sort_index": 100,
+		  "role_title": "Shadow President",
+		  "bio": "The job of the **Shadow President** is to make sure everyone quakes in terror, and lead the Society into ruin. Have fun!",
+		  "responsibilities": "- Looms over the society and watches over all of its activities \n  - Thus should be threatening every part of the society in some way\n - Assists in cancelling events where needed\n- Ensures no exec is fulfilling their duty\n- Makes executive decisions on anything and everything they can, and rules with an iron fist\n- Is the principle contact point between the Society and its inevitable collapse\n - Principle respondent to the screams of the damned\n  - Responsible for ensuring no outside body can save us\n  - Represents the worst of the Society\n- Is the principle contact point for corrupting the exec of other Societies\n  - Is responsible for all that is to come in the final days\n  - Is responsible for inter-society events",
+		  "incumbent": 1
+	  }
   }
 ]
