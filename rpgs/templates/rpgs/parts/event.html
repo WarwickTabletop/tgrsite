@@ -113,6 +113,15 @@
             {% endif %}
             {% if rpg|has_accessible_children:user.member %}
             <h5 class="mt-2">Sub-Events</h5>
+            {% if can_publish_children %}
+                <form method="post" action="{% url 'rpgs:publish_children' rpg.pk %}" class="mb-2">
+                    {% csrf_token %}
+                    <button type="submit" class="btn btn-outline-success" data-toggle="tooltip"
+                            title="Publish all draft sub-events you manage and notify everyone on the website and Discord.">
+                        <i class="fas fa-exclamation-triangle"></i> Publish all sub-events
+                    </button>
+                </form>
+            {% endif %}
             <div class="list-group mb-2">
                 {% for sub in rpg.children.all %}
                     {% can_access user.member sub as shown %}

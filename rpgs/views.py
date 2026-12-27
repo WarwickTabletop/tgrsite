@@ -5,6 +5,7 @@ from django.contrib.auth.models import User
 from django.contrib.messages import add_message
 from django.contrib.messages import constants as messages
 from django.contrib.messages.views import SuccessMessageMixin
+from django.db import transaction
 from django.db.models import F, Count, Q, Case, When, IntegerField, ExpressionWrapper
 # testing
 from django.http import HttpResponseRedirect, JsonResponse
@@ -69,6 +70,12 @@ class Index(generic.ListView):
         return queryset.order_by('published', '-pinned', '-created_at', 'full')
 
 
+def publishable_children(parent, member):
+    for child in parent.children.filter(published=False):
+        if can_access(member, child) and can_manage(member, child):
+            yield child
+
+
 class Detail(UserPassesTestMixin, generic.DetailView):
     template_name = 'rpgs/detail.html'
     model = Rpg
@@ -77,6 +84,14 @@ class Detail(UserPassesTestMixin, generic.DetailView):
     def test_func(self):
         rpg = get_object_or_404(Rpg, id=self.kwargs['pk'])
         return can_access(member_or_none(self.request), rpg)
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        member = member_or_none(self.request)
+        context['can_publish_children'] = (
+            can_manage(member, self.object)
+            and any(publishable_children(self.object, member)))
+        return context
 
 
 def notify_rpg(object):
@@ -94,9 +109,14 @@ def notify_rpg(object):
     # Current Discord webhook bug: it doesn't like some URLs with trailing slashes.
     discord_message += f"\nVisit https://www.warwicktabletop.co.uk{url[:-1]} to sign up."
 
-    notify_discord(discord_message, object.creator)
-    object.published = True
-    object.save()
+    transaction.on_commit(lambda: notify_discord(discord_message, object.creator))
+
+
+@transaction.atomic
+def publish_draft(rpg):
+    # Only the request that changes the draft should send notifications.
+    if Rpg.objects.filter(pk=rpg.pk, published=False).update(published=True):
+        notify_rpg(rpg)
 
 
 class Create(LoginRequiredMixin, IdempotentMixin, generic.CreateView):
@@ -171,8 +191,20 @@ class Publish(LoginRequiredMixin, UserPassesTestMixin, generic.View):
         return can_manage(self.request.user.member, self.rpg) and not self.rpg.published
 
     def post(self, request, *args, **kwargs):
-        notify_rpg(self.rpg)
+        publish_draft(self.rpg)
         return HttpResponseRedirect(reverse('rpgs:detail', kwargs={'pk': self.kwargs['pk']}))
+
+
+class PublishChildren(LoginRequiredMixin, UserPassesTestMixin, generic.View):
+    def test_func(self):
+        self.parent = get_object_or_404(Rpg, pk=self.kwargs['pk'])
+        member = self.request.user.member
+        return can_access(member, self.parent) and can_manage(member, self.parent)
+
+    def post(self, request, *args, **kwargs):
+        for child in publishable_children(self.parent, request.user.member):
+            publish_draft(child)
+        return HttpResponseRedirect(self.parent.get_absolute_url())
 
 
 class Join(LoginRequiredMixin, UserPassesTestMixin, generic.View):
