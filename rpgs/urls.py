@@ -14,6 +14,8 @@ urlpatterns = [
 
     path('<int:pk>/join/', views.Join.as_view(), name='join'),
     path('<int:pk>/publish/', views.Publish.as_view(), name='publish'),
+    path('<int:pk>/publish-children/', views.PublishChildren.as_view(),
+         name='publish_children'),
     path('<int:pk>/leave/', views.Leave.as_view(), name='leave'),
 
     path('<int:pk>/kick/', views.Kick.as_view(), name='kick'),
