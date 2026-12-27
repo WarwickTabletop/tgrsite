@@ -2,6 +2,7 @@ from django.core.management.base import BaseCommand
 from users.models import User
 
 from messaging.models import Message
+from notifications.models import Notification
 
 from getpass import getpass
 
@@ -36,4 +37,10 @@ identifies it.""")
                     f"Message {m.thread} censored:\n{self.style.SUCCESS(m.content.replace(sensitive, '*' * len(sensitive)))}")
                 m.content = "(This message has been censored.)"
                 m.save()
+        # Notifications repeat the visible message text, so remove any that
+        # still contain the sensitive information as well.
+        deleted, _ = Notification.objects.filter(
+            content__contains=sensitive).delete()
+        self.stdout.write(
+            f"Deleted {deleted} notification(s) containing the sensitive information.")
         self.stdout.write("Censored all relevant messages.")
